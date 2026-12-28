@@ -2908,3 +2908,5 @@ footer p {
     background-color: #1c1c1e;
   }
 }
+
+.demo-notice { margin: 0 0 0.75rem; padding: 0.55rem 0.75rem; border: 1px solid currentColor; border-radius: 0.35rem; font-size: 0.82rem; }

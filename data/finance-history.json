@@ -1,0 +1,234 @@
+{
+  "version": 7,
+  "maxMonths": 12,
+  "currency": "EUR",
+  "timezone": "Europe/Vilnius",
+  "salarySchedule": {
+    "dayOfMonth": 12,
+    "weekendRule": "previousFriday"
+  },
+  "months": [
+    {
+      "month": "2026-10",
+      "label": "October 2026",
+      "period": {
+        "start": "2026-10-12",
+        "end": "2026-11-11"
+      },
+      "currency": "EUR",
+      "timezone": "Europe/Vilnius",
+      "updatedAt": "2026-10-20",
+      "revision": 1,
+      "salary": 3200,
+      "savingsGoal": 650,
+      "additionalIncome": [
+        {
+          "id": "2026-10-demo-income",
+          "amount": 120,
+          "note": "Sample side income",
+          "noteTranslations": {
+            "en": "Sample side income",
+            "ru": "Пример дополнительного дохода"
+          },
+          "date": "2026-10-15",
+          "source": "site"
+        }
+      ],
+      "expenses": [
+        {
+          "id": "2026-10-demo-rent",
+          "amount": 680,
+          "note": "Sample housing payment",
+          "noteTranslations": {
+            "en": "Sample housing payment",
+            "ru": "Пример оплаты жилья"
+          },
+          "date": "2026-10-12",
+          "source": "site",
+          "category": "Debt & repayments",
+          "paymentMethod": "debit",
+          "recurring": true,
+          "frequency": "monthly"
+        },
+        {
+          "id": "2026-10-demo-groceries",
+          "amount": 27.35,
+          "note": "Sample groceries",
+          "noteTranslations": {
+            "en": "Sample groceries",
+            "ru": "Пример покупки продуктов"
+          },
+          "date": "2026-10-16",
+          "source": "site",
+          "category": "Food",
+          "paymentMethod": "debit",
+          "recurring": false
+        },
+        {
+          "id": "2026-10-demo-transport",
+          "amount": 14.75,
+          "note": "Sample train ticket",
+          "noteTranslations": {
+            "en": "Sample train ticket",
+            "ru": "Пример билета на поезд"
+          },
+          "date": "2026-10-19",
+          "source": "site",
+          "category": "Transport & Travel",
+          "paymentMethod": "credit",
+          "creditStatus": "repaid",
+          "repaidAt": "2026-10-20",
+          "recurring": false
+        }
+      ]
+    },
+    {
+      "month": "2026-11",
+      "label": "November 2026",
+      "period": {
+        "start": "2026-11-12",
+        "end": "2026-12-10"
+      },
+      "currency": "EUR",
+      "timezone": "Europe/Vilnius",
+      "updatedAt": "2026-11-20",
+      "revision": 1,
+      "salary": 3240,
+      "savingsGoal": 650,
+      "additionalIncome": [
+        {
+          "id": "2026-11-demo-income",
+          "amount": 120,
+          "note": "Sample side income",
+          "noteTranslations": {
+            "en": "Sample side income",
+            "ru": "Пример дополнительного дохода"
+          },
+          "date": "2026-11-15",
+          "source": "site"
+        }
+      ],
+      "expenses": [
+        {
+          "id": "2026-11-demo-rent",
+          "amount": 680,
+          "note": "Sample housing payment",
+          "noteTranslations": {
+            "en": "Sample housing payment",
+            "ru": "Пример оплаты жилья"
+          },
+          "date": "2026-11-12",
+          "source": "site",
+          "category": "Debt & repayments",
+          "paymentMethod": "debit",
+          "recurring": true,
+          "frequency": "monthly"
+        },
+        {
+          "id": "2026-11-demo-groceries",
+          "amount": 28.35,
+          "note": "Sample groceries",
+          "noteTranslations": {
+            "en": "Sample groceries",
+            "ru": "Пример покупки продуктов"
+          },
+          "date": "2026-11-16",
+          "source": "site",
+          "category": "Food",
+          "paymentMethod": "debit",
+          "recurring": false
+        },
+        {
+          "id": "2026-11-demo-transport",
+          "amount": 14.75,
+          "note": "Sample train ticket",
+          "noteTranslations": {
+            "en": "Sample train ticket",
+            "ru": "Пример билета на поезд"
+          },
+          "date": "2026-11-19",
+          "source": "site",
+          "category": "Transport & Travel",
+          "paymentMethod": "credit",
+          "creditStatus": "repaid",
+          "repaidAt": "2026-11-20",
+          "recurring": false
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "label": "December 2026",
+      "period": {
+        "start": "2026-12-11",
+        "end": "2027-01-11"
+      },
+      "currency": "EUR",
+      "timezone": "Europe/Vilnius",
+      "updatedAt": "2026-12-19",
+      "revision": 1,
+      "salary": 3280,
+      "savingsGoal": 650,
+      "additionalIncome": [
+        {
+          "id": "2026-12-demo-income",
+          "amount": 120,
+          "note": "Sample side income",
+          "noteTranslations": {
+            "en": "Sample side income",
+            "ru": "Пример дополнительного дохода"
+          },
+          "date": "2026-12-14",
+          "source": "site"
+        }
+      ],
+      "expenses": [
+        {
+          "id": "2026-12-demo-rent",
+          "amount": 680,
+          "note": "Sample housing payment",
+          "noteTranslations": {
+            "en": "Sample housing payment",
+            "ru": "Пример оплаты жилья"
+          },
+          "date": "2026-12-11",
+          "source": "site",
+          "category": "Debt & repayments",
+          "paymentMethod": "debit",
+          "recurring": true,
+          "frequency": "monthly"
+        },
+        {
+          "id": "2026-12-demo-groceries",
+          "amount": 29.35,
+          "note": "Sample groceries",
+          "noteTranslations": {
+            "en": "Sample groceries",
+            "ru": "Пример покупки продуктов"
+          },
+          "date": "2026-12-15",
+          "source": "site",
+          "category": "Food",
+          "paymentMethod": "debit",
+          "recurring": false
+        },
+        {
+          "id": "2026-12-demo-transport",
+          "amount": 14.75,
+          "note": "Sample train ticket",
+          "noteTranslations": {
+            "en": "Sample train ticket",
+            "ru": "Пример билета на поезд"
+          },
+          "date": "2026-12-18",
+          "source": "site",
+          "category": "Transport & Travel",
+          "paymentMethod": "credit",
+          "creditStatus": "repaid",
+          "repaidAt": "2026-12-19",
+          "recurring": false
+        }
+      ]
+    }
+  ]
+}

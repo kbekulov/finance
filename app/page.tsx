@@ -1207,6 +1207,7 @@ export default function Home() {
 
   return (
     <main>
+        <p class="demo-notice" role="note">Demo data · All records are fictional</p>
       <div className="shell">
         {outstandingCreditTotal > 0 && (
           <section className="credit-alert" role="alert" aria-live="assertive">

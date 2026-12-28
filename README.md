@@ -1,5 +1,8 @@
 # Operating Manual for AI Maintainers
 
+**Demo only.** All bundled finance and fitness records are fictional. Do not enter real records in this public project.
+
+
 This repository is a personal salary-cycle finance and physical-fitness tracker maintained through chat. This document is the operational specification for future AI maintainers. Keep it concise, current, and action-oriented. Do not replace it with marketing copy, screenshots, or a conventional end-user README.
 
 The user's latest explicit instruction always takes precedence over an older preference recorded here. When that instruction establishes a durable rule, update this manual, both implementations, and relevant tests in the same change so the conflict does not recur. Do not reinterpret a one-time exception as a permanent rule.

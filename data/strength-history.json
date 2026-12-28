@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "timezone": "Europe/Vilnius",
+  "updatedAt": "2026-12-19",
+  "revision": 1,
+  "entries": [
+    {
+      "id": "demo-strength-1",
+      "date": "2026-10-19",
+      "weightKg": 73.5,
+      "maxPullUpsSingleSet": 4,
+      "maxPushUpsSingleSet": 18,
+      "source": "chat"
+    },
+    {
+      "id": "demo-strength-2",
+      "date": "2026-11-18",
+      "weightKg": 74,
+      "maxPullUpsSingleSet": 5,
+      "maxPushUpsSingleSet": 21,
+      "source": "chat"
+    },
+    {
+      "id": "demo-strength-3",
+      "date": "2026-12-19",
+      "weightKg": 74.2,
+      "maxPullUpsSingleSet": 6,
+      "maxPushUpsSingleSet": 24,
+      "source": "chat"
+    }
+  ]
+}
